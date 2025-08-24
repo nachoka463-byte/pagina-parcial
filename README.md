@@ -1,0 +1,2 @@
+# pagina-parcial
+parcial
